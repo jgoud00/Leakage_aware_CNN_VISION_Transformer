@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+artifacts/
+*.pyc
+.env
+qa/
+experiments/runs/
+experiments/results/*.csv
+*.db
+fix-esc*.js
+*.zip

@@ -1,0 +1,178 @@
+{
+  "manifest": "p1_volume.csv",
+  "fold": "0",
+  "labels": [
+    "MildModerateDemented",
+    "NonDemented",
+    "VeryMildDemented"
+  ],
+  "fit_slices": 3200,
+  "test_slices": 1280,
+  "test_volumes": 40,
+  "augmentation": "RandomAffine(degrees=7, translate=(0.05, 0.05))",
+  "selection": "fixed final epoch, no early stopping",
+  "runs": {
+    "resnet18": {
+      "epochs": 20,
+      "lr": 0.0001,
+      "wd": 0.0001,
+      "warmup": 0,
+      "parameters": 11178051,
+      "train_loss": [
+        0.7266,
+        0.3224,
+        0.1944,
+        0.1071,
+        0.0927,
+        0.057,
+        0.0546,
+        0.0445,
+        0.0531,
+        0.0474,
+        0.0501,
+        0.0279,
+        0.028,
+        0.0154,
+        0.0096,
+        0.0169,
+        0.0216,
+        0.0254,
+        0.0134,
+        0.0142
+      ],
+      "seconds_per_epoch": [
+        12.8,
+        12.1,
+        12.1,
+        12.1,
+        12.1,
+        12.1,
+        12.1,
+        12.2,
+        12.1,
+        12.2,
+        12.1,
+        12.1,
+        12.2,
+        12.3,
+        12.5,
+        12.4,
+        12.3,
+        12.5,
+        12.6,
+        12.6
+      ],
+      "peak_vram_mb": 572.1,
+      "total_seconds": 245.5,
+      "slice_macro_f1": 0.5217,
+      "slice_balanced_accuracy": 0.5135,
+      "volume_macro_f1": 0.4615,
+      "volume_balanced_accuracy": 0.4579,
+      "volume_confusion": [
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          17,
+          2
+        ],
+        [
+          0,
+          9,
+          5
+        ]
+      ],
+      "slice_n": 1280,
+      "volume_n": 40
+    },
+    "vit_small_patch16_224": {
+      "epochs": 25,
+      "lr": 5e-05,
+      "wd": 0.05,
+      "warmup": 3,
+      "parameters": 21666819,
+      "train_loss": [
+        0.9406,
+        0.7643,
+        0.7525,
+        0.5575,
+        0.395,
+        0.3044,
+        0.2084,
+        0.1399,
+        0.1385,
+        0.1107,
+        0.0488,
+        0.0759,
+        0.0355,
+        0.0169,
+        0.0129,
+        0.013,
+        0.0137,
+        0.0055,
+        0.0055,
+        0.0044,
+        0.003,
+        0.0031,
+        0.0028,
+        0.004,
+        0.0028
+      ],
+      "seconds_per_epoch": [
+        19.4,
+        18.9,
+        19.1,
+        19.1,
+        19.1,
+        19.1,
+        19.1,
+        19.1,
+        19.1,
+        21.2,
+        21.3,
+        20.7,
+        19.9,
+        19.6,
+        19.5,
+        19.5,
+        19.6,
+        19.7,
+        19.7,
+        19.7,
+        19.6,
+        19.9,
+        19.8,
+        19.9,
+        19.9
+      ],
+      "peak_vram_mb": 1395.0,
+      "total_seconds": 491.5,
+      "slice_macro_f1": 0.5824,
+      "slice_balanced_accuracy": 0.5964,
+      "volume_macro_f1": 0.6744,
+      "volume_balanced_accuracy": 0.696,
+      "volume_confusion": [
+        [
+          4,
+          0,
+          2
+        ],
+        [
+          2,
+          17,
+          1
+        ],
+        [
+          3,
+          3,
+          8
+        ]
+      ],
+      "slice_n": 1280,
+      "volume_n": 40
+    }
+  }
+}

@@ -1,0 +1,5 @@
+-r requirements.txt
+# For GPU training install the matching CUDA wheel, e.g. from https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+scikit-learn==1.8.0
